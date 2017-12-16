@@ -47,7 +47,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Flow
 
-![](https://github.com/IBM/powerai-vision-object-detection/doc/source/images/architecture.png)
+![architecture](https://raw.githubusercontent.com/IBM/powerai-vision-object-detection/master/doc/source/images/architecture.png)
 
 1. User uploads images to create a PowerAI Vision dataset
 2. User labels objects in the image dataset prior to training
