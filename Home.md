@@ -1,17 +1,14 @@
 # Short Name
 
-Locate and count items on a shelf with PowerAI Vision object detection
+Locate and count items in an image with object detection
 
 # Short Description
 
-PowerAI Vision uses Deep Learning to create trained models based on images that you upload and label. You don't need to write any code to train, deploy, and test a new object detection model. You will simply upload the images, use your mouse to label the objects in your images, and then let PowerAI Vision do the learning. Once the 
- model is built, you can deploy it with a single click.
-
-The deployed model can be tested in the PowerAI Vision UI. You can also use the REST endpoint with a curl command, your favorite REST client, or your own app.
+Use deep learning to create a model and a REST endpoint to allow your app to detect, locate and count your product on store shelves
 
 # Offering Type
 
-Cognitive
+Cognitive & Data Analytics
 
 # Introduction
 
