@@ -12,7 +12,7 @@ Cognitive & Data Analytics
 
 # Introduction
 
-PowerAI Vision uses Deep Learning to create trained models based on images that you upload and label. You don't need to write any code to train, deploy, and test a new object detection model. You will simply upload the images, use your mouse to label the objects in your images, and then let PowerAI Vision do the learning. Once the 
+PowerAI Vision uses deep learning to create trained models based on images that you upload and label. You don't need to write any code to train, deploy, and test a new object detection model. You will simply upload the images, use your mouse to label the objects in your images, and then let PowerAI Vision do the learning. Once the 
  model is built, you can deploy it with a single click.  The deployed model can be tested in the PowerAI Vision UI. You can also use the REST endpoint with a curl command, your favorite REST client, or your own app.
 
 # Author
