@@ -33,17 +33,21 @@ By Mark Sturdevant
 
 # Overview
 
-PowerAI Vision uses Deep Learning to create trained models based on images that you upload and label. You don't need to write any code to train, deploy, and test a new object detection model. You will simply upload the images, use your mouse to label the objects in your images, and then let PowerAI Vision do the learning. Once the 
- model is built, you can deploy it with a single click.
+In this Code Pattern, we will use PowerAI Vision Object Detection to detect and label objects, within an image, based on customized training.
 
-The deployed model can be tested in the PowerAI Vision UI. You can also use the REST endpoint with a curl command, your favorite REST client, or your own app.
+> This example can easily be customized with your own datasets.
+
+An example dataset has been provided with images of Coca-Cola bottles. Once we train and deploy a model, we'll have a REST endpoint that allows us locate and count Coke bottles in an image.
+
+Deep learning training will be used to create a model for object detection. With PowerAI Vision, deep learning training is as easy as a few clicks of a mouse. Once the task has completed, the model can be deployed with another click.
+
+PowerAI Vision presents REST APIs for inference operations. Object detection with your custom model can be used from any REST client and can also be tested in the PowerAI Vision UI.
 
 When the reader has completed this Code Pattern, they will understand how to:
 
 * Create a dataset for object detection with PowerAI Vision
 * Train and deploy a model based on the dataset
 * Test the model via REST calls
-
 
 # Flow
 
