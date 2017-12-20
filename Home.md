@@ -68,11 +68,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Blog
 
-## Blog Title
-
-## Blog Author
-
-## Blog Content
+* https://developer.ibm.com/code/?p=29026&preview=true
 
 # Links
 
