@@ -41,7 +41,7 @@ An example dataset has been provided with images of Coca-Cola bottles. Once we t
 
 Deep learning training will be used to create a model for object detection. With PowerAI Vision, deep learning training is as easy as a few clicks of a mouse. Once the task has completed, the model can be deployed with another click.
 
-PowerAI Vision presents REST APIs for inference operations. Object detection with your custom model can be used from any REST client and can also be tested in the PowerAI Vision UI.
+PowerAI Vision presents REST APIs for inference operations. Object detection with your custom model can be used from any REST client and can also be tested in the PowerAI Vision UI. An example node.js app is included to demonstrate how to upload an image and draw the image with labels and bounding boxes around detected objects.
 
 When the reader has completed this Code Pattern, they will understand how to:
 
