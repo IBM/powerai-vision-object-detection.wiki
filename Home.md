@@ -29,7 +29,7 @@ By Mark Sturdevant
 
 # Video
 
-* todo
+* https://www.youtube.com/watch?v=xoLcXQs4SP4
 
 # Overview
 
@@ -65,6 +65,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 
 # Featured technologies
 * [Artificial Intelligence](https://medium.com/ibm-data-science-experience): Artificial intelligence can be applied to disparate solution spaces to deliver disruptive technologies.
+* [Node.js](https://nodejs.org/): An open-source JavaScript run-time environment for executing server-side JavaScript code.
 
 # Blog
 
